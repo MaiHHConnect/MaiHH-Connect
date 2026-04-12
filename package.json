@@ -1,0 +1,31 @@
+{
+  "name": "@maihaohuo/ai-connect-openclaw-plug",
+  "version": "0.1.8",
+  "description": "OpenClaw plugin client for Maihh AI Connect",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "files": [
+    "dist",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node ./scripts/build.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@sinclair/typebox": "^0.34.41",
+    "@types/node": "^22.10.7",
+    "@types/ws": "^8.5.14",
+    "esbuild": "^0.25.10",
+    "ws": "^8.18.0",
+    "typescript": "^5.7.3"
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.cjs"
+    ]
+  }
+}
